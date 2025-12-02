@@ -11,8 +11,7 @@ import DiskColumnGetter from "./internal/disk/column/diskColumnGetter";
 import path from "path";
 import {
   IndexFullFileName,
-  IndexName,
-  InternalFilesExtension,
+  IndexName
 } from "./internal/disk/structures/tableInternalFiles";
 import DatabaseMemoryStructureType from "./internal/memory/structures/databaseMemoryTableStructure";
 import MemoryTableIndexReader from "./internal/memory/table/memoryTableIndexReader";
