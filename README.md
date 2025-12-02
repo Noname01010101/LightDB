@@ -6,12 +6,21 @@ LightDB is a small, TypeScript-based lightweight filesystem-backed database used
 - **Node.js**: v18+ recommended
 - **npm**: shipped with Node.js (or use `pnpm`/`yarn` if you prefer)
 
-**Install**
+**Install and setup**
 Install dependencies with:
 
 ```powershell
 npm install
 ```
+
+Compile with:
+
+```powershell
+npm run compile
+```
+
+**How to use it**
+After the setup, import the class exported in lightDatabase.js in the dist folder
 
 **Run tests**
 This project uses `vitest` for tests. Run the test suite with:
@@ -25,10 +34,6 @@ Run tests in watch mode while developing:
 ```powershell
 npx vitest --watch
 ```
-
-**Build / TypeScript**
-The project contains TypeScript source files. To compile the project to JavaScript (using the local `typescript` dev dependency):
-    `npm run compile`
 
 
 **Project layout (short)**
