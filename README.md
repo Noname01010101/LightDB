@@ -36,7 +36,7 @@ npm run test
 Run tests in watch mode while developing:
 
 ```powershell
-npx vitest --watch
+npm run test
 ```
 
 
