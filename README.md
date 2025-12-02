@@ -7,6 +7,7 @@ LightDB is a small, TypeScript-based lightweight filesystem-backed database used
 - **npm**: shipped with Node.js (or use `pnpm`/`yarn` if you prefer)
 
 **Install and setup**
+
 Install dependencies with:
 
 ```powershell
